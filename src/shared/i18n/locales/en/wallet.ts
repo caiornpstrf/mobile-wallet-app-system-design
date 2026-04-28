@@ -1,0 +1,41 @@
+export const wallet = {
+  dashboard: {
+    title: 'My Wallet',
+    balanceLabel: 'Available Balance',
+    deviceLanguage: 'Your phone language is set to {{language}}',
+    offline: 'No internet connection',
+    staleData: 'Showing cached data',
+    transactionsTitle: 'Recent Transactions',
+    emptyTransactions: 'No transactions yet',
+    loadingBalance: 'Loading balance…',
+    errorBalance: 'Balance unavailable',
+    errorTransactions: 'Failed to load transactions',
+  },
+  transactionDetail: {
+    title: 'Transaction Details',
+    staleData: 'Showing cached data',
+    errorLoad: 'Failed to load transaction',
+    date: 'Date',
+    type: 'Type',
+    status: 'Status',
+    description: 'Description',
+    from: 'From',
+    to: 'To',
+    fee: 'Fee',
+    card: 'Card',
+    accountNumber: 'Account',
+  },
+  shared: {
+    types: {
+      deposit: 'Deposit',
+      withdrawal: 'Withdrawal',
+      transfer: 'Transfer',
+      payment: 'Payment',
+    },
+    statuses: {
+      completed: 'Completed',
+      pending: 'Pending',
+      failed: 'Failed',
+    },
+  },
+} as const;
